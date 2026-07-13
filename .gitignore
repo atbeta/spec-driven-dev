@@ -1,0 +1,32 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Python (in case future tooling uses Python for publish script)
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Node (in case of validation tooling)
+node_modules/
+.npm
+
+# Env / secrets — never commit
+.env
+.env.local
+*.pem
+secrets/
+
+# Build artifacts
+dist/
+build/
+*.log
+
+# Skill Workshop artifacts (regenerable)
+.skill-workshop-cache/
